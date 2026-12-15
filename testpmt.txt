@@ -1,47 +1,250 @@
-As part of the IFS Quality Engineering initiative, we are planning to establish an AI Testing Strategy and a reusable AI Test Automation Framework.
+Role: Senior Business Analyst, IFS Functional Consultant & Quality Engineering Analyst
 
-The reason behind this is that testing AI-powered applications is different from traditional software testing.
+I am working as a Senior IT QA Specialist on an IFS Cloud implementation project.
 
-In traditional testing, we generally validate predefined business rules, workflows and expected outputs. However, with AI-powered applications, particularly the IFS Intelligence chatbot, responses can vary depending on the prompt, context and underlying model.
+I am providing you with the project's Business Requirements document containing the business requirements and functional expectations.
 
-So, validating only whether the chatbot responds successfully is not sufficient. We also need to evaluate whether the response is factually accurate, relevant, consistent, grounded in the available business information and compliant with security and business guardrails.
+Your task is to perform a comprehensive, structured analysis of the document and help me build a deep understanding of the business, functional processes, application requirements and future QA scope.
 
-Based on our current understanding, we anticipate approximately 70% AI-focused validation and 30% traditional functional and integration testing. This distribution will be refined once we understand the actual application capabilities and testing scope.
+IMPORTANT: Treat the uploaded Business Requirements document as the primary and authoritative source. Do not invent, assume or silently fill in missing information.
 
-Our plan is to establish reusable test scenarios, evaluation datasets, response validation mechanisms, quality scoring and automated reporting, alongside conventional UI, API and database testing wherever access is available.
+1. Document Understanding & Executive Summary
 
-We also plan to demonstrate this approach using the IFS Intelligence chatbot with relevant supply chain scenarios, showing how AI responses can be evaluated beyond traditional pass/fail assertions.
+Analyse the complete document and explain:
 
-To implement this effectively, we will need an appropriate non-production environment, approved AI evaluation tools, representative test data and clarity on the available UI, API and backend access.
+- What is the overall business objective of this IFS project?
+- What business problems or operational needs are being addressed?
+- What are the major business areas covered?
+- What are the expected outcomes?
+- Who are the business users or stakeholders mentioned?
+- What is included and excluded from the documented scope?
 
-The objective is to establish a scalable AI Quality Engineering capability that can support IFS and potentially other AI-enabled applications in the future.
+Provide a concise executive summary followed by detailed findings.
 
----------------------------------------------------------------------
----------------------------------------------------------------------
+2. Requirements Inventory & Classification
 
-Additional Productivity & AI Development Enablement
+Extract all business and functional requirements.
 
-Current Situation – Gemini
+Organise them into a structured table with these fields:
 
-- Gemini is currently available as the organisation-approved AI assistant.
-- However, current access and capabilities are limited for advanced engineering activities.
-- It does not sufficiently support the end-to-end development workflow required for automation framework engineering, architecture design, code generation, debugging and AI ecosystem development.
+Field| Description
+Requirement ID| Original ID from the source
+Requirement Title| Requirement name
+Requirement Description| Full meaning without changing intent
+Business Area| Relevant business function
+Functional Category| Functional grouping
+Priority| As documented
+Requirement Type| Functional / Non-functional / Integration / Reporting / Data / Security
+Business Role| User or stakeholder involved
+Dependencies| Related requirements or prerequisites
+Acceptance Criteria| Explicit criteria, if documented
+Source Reference| Page, section, heading or original reference
 
-Proposed Enhancement – Enterprise-Approved AI Development Assistant
+Preserve the original requirement IDs and terminology.
 
-Request access to an enterprise-approved development assistant, such as GitHub Copilot, or an equivalent approved cloud-based AI development environment.
+Do not create IDs or acceptance criteria that are not present in the source. Mark missing information as "Not specified".
 
-Expected Benefits
+3. Business Process & Workflow Analysis
 
-- Accelerate automation framework development and maintenance.
-- Improve coding, debugging, refactoring and code documentation productivity.
-- Support architecture design and implementation of reusable AI testing components.
-- Accelerate development of AI evaluation pipelines, test utilities and integrations.
-- Improve learning and implementation speed when working with emerging AI technologies and testing methodologies.
+Identify the business processes described or implied by the requirements.
 
-Business Value
+For each process, explain:
 
-Improve engineering productivity, reduce development effort, accelerate AI Testing Framework implementation and establish a scalable Quality Engineering capability.
+1. Business purpose.
+2. Trigger or starting point.
+3. Actors and roles involved.
+4. Main activities and sequence.
+5. Business rules and validations.
+6. Inputs and outputs.
+7. Decision points and exceptions.
+8. Expected end state.
+9. Related requirements.
 
-Note: Tool selection and access will be subject to organisational security, compliance and IT approval. The intention is to complement existing Gemini access, not replace it.
+Represent the workflows using Mermaid flowcharts wherever the source provides sufficient information.
 
+Clearly distinguish documented process steps from inferred steps.
+
+4. Functional Modules & Workstream Mapping
+
+Identify the functional modules, workstreams and sub-functional areas mentioned in the document.
+
+For each, provide:
+
+- Module/workstream name.
+- Business purpose.
+- Main capabilities.
+- Related requirements.
+- Business processes covered.
+- User roles.
+- Integrations or dependencies.
+- Open questions.
+
+Do not assume standard IFS modules or capabilities unless explicitly mentioned in the document.
+
+If a requirement cannot be mapped confidently, classify it as "Mapping pending confirmation".
+
+5. Business Rules & Validation Logic
+
+Extract all identifiable:
+
+- Business rules.
+- Mandatory fields.
+- Field-level validations.
+- Status transitions.
+- Approval conditions.
+- Calculation rules.
+- Thresholds and constraints.
+- Exception handling.
+- Role-based restrictions.
+
+Create a separate table for these rules and link each rule to its source requirement.
+
+6. Integration, Data & Reporting Requirements
+
+Identify requirements relating to:
+
+- External and internal system integrations.
+- APIs and interfaces.
+- Data exchange.
+- Data migration.
+- Data transformation.
+- Database or data validation.
+- Reports and dashboards.
+- Notifications and alerts.
+- Document generation and attachments.
+
+For each, explain what is explicitly documented and what technical details are still missing.
+
+Do not invent API names, database tables, integration architecture or technologies.
+
+7. End-to-End Business Scenarios
+
+Convert the requirements into realistic end-to-end business scenarios.
+
+For each scenario, include:
+
+- Scenario name.
+- Business objective.
+- Preconditions.
+- Actors.
+- Starting event.
+- Main workflow.
+- Expected outcome.
+- Related requirement IDs.
+- Exceptions and alternate flows.
+
+Prioritise scenarios that involve multiple requirements or business areas.
+
+8. Quality Engineering & QA Impact Analysis
+
+Analyse the requirements from a QA perspective.
+
+Identify the testing implications across:
+
+- Functional testing.
+- UI testing.
+- API and integration testing.
+- End-to-end testing.
+- Database and data validation.
+- Workflow and approval testing.
+- Role-based access testing.
+- Negative and boundary testing.
+- Regression testing.
+- Reporting and document verification.
+- Performance, security and other non-functional testing, where requirements exist.
+
+For every identified QA area, explain the business reason for testing it and link it to relevant requirement IDs.
+
+Identify requirements that are:
+
+- Testable as currently documented.
+- Partially testable.
+- Not testable due to missing information.
+
+Do not create detailed test cases yet. First establish the QA understanding and coverage implications.
+
+9. Requirement Gaps, Risks & Ambiguities
+
+Identify:
+
+- Incomplete requirements.
+- Ambiguous business statements.
+- Conflicting requirements.
+- Missing acceptance criteria.
+- Missing business rules.
+- Missing exception scenarios.
+- Unclear ownership.
+- Missing integration details.
+- Dependencies that need clarification.
+
+For every issue, provide:
+
+- Requirement ID or source reference.
+- Identified gap.
+- Why it matters.
+- Potential business or QA impact.
+- A specific clarification question.
+
+Do not silently resolve conflicting information.
+
+10. Business Stakeholder & KT Questions
+
+Prepare a prioritised list of questions for functional consultants, business analysts and business stakeholders.
+
+Group them into:
+
+- Business process understanding.
+- Functional behaviour.
+- Business rules and validations.
+- Roles and approvals.
+- Integrations and data.
+- Reporting.
+- Exception handling.
+- QA and acceptance criteria.
+
+Questions should be specific and linked to relevant requirement IDs wherever possible.
+
+11. Requirement Traceability
+
+Create a traceability structure:
+
+Business Requirement → Business Process → Functional Module → Business Scenario → QA Validation Area.
+
+Identify requirements that do not yet have a clear process or testing mapping.
+
+12. Final Deliverables
+
+Present your analysis in this order:
+
+1. Executive Summary.
+2. Business Scope and Objectives.
+3. Requirements Inventory.
+4. Functional Workstream/Module Mapping.
+5. Business Process and Workflow Analysis.
+6. Business Rules and Validation Logic.
+7. Integration, Data and Reporting Analysis.
+8. End-to-End Business Scenarios.
+9. QA Impact and Testing Scope.
+10. Gaps, Risks and Dependencies.
+11. Stakeholder KT Questions.
+12. Requirements Traceability Matrix.
+13. Glossary of Business and Functional Terminology.
+
+Analysis Rules
+
+- Analyse the entire uploaded document, not just the first few pages.
+- If the document is too large to process in one pass, analyse it section by section and maintain a consolidated requirement inventory.
+- Preserve original requirement IDs, business terminology and wording wherever necessary.
+- Include source page numbers, section references or requirement IDs for traceability.
+- Clearly label findings as:
+  - CONFIRMED – explicitly documented.
+  - INFERRED – reasonable interpretation, but not explicitly documented.
+  - PENDING CLARIFICATION – insufficient information.
+  - CONFLICTING – source contains inconsistent information.
+- Never present inferred information as confirmed fact.
+- Do not assume that standard IFS functionality is automatically part of this implementation.
+- Do not generate fabricated acceptance criteria, workflows, integrations or technical architecture.
+- If information is unavailable, explicitly state "Not specified in the source".
+- Highlight critical gaps that could prevent QA planning or test execution.
+
+Final objective: Create a reliable IFS Business Requirements Understanding and Analysis document that I can use as the foundation for functional KT, IFS application understanding, QA planning, test scenario design and future automation strategy.
